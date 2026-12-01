@@ -52,6 +52,11 @@ flowchart TD
 
 ## Using Sleuthbots
 
+Want to learn how to use the sleuthbots agents?
+See the [example investigation walkthrough](./docs/example-walkthrough.md) to learn how you can use sleuthbots to investigate a small Python CLI bug.
+
+Other useful commands:
+
 ```bash
 # Run the unit tests
 python3 -m unittest discover -s tests
