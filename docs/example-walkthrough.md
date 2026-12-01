@@ -38,7 +38,7 @@ Skinner should initialize a local `.sleuthbots/` workspace, create a case, and a
 
 ### Clarify intent
 
-Give descriptive answers and explain anything the agents needs to understand the problem, and the root cause you are looking for.
+Give descriptive answers and explain anything the agents need to understand the problem, and the root cause you are looking for.
 For example, Skinner might ask which inputs fail and whether the captures match the current code.
 You could answer:
 
